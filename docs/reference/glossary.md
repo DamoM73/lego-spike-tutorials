@@ -10,6 +10,7 @@ This glossary lists every technical term used on this site, in alphabetical orde
 - **ambient light** – the general light in the surroundings. ([Colour Sensor](../sensors/colour.md))
 - **angular motor** – a motor that can turn an exact number of degrees because it has a built-in encoder. ([Motor](../motors/motor.md))
 - **arc** – a path that follows part of a circle. ([Driving](../drivebase/driving.md))
+- **argument** – a value we send into a function when we call it. ([Functions](../start/functions.md))
 - **axis** – an imaginary line, called x, y or z, along which something moves or around which it turns. ([IMU](../hub/imu.md))
 - **axle track** – the distance between where the two wheels touch the ground, in millimetres. ([Driving](../drivebase/driving.md))
 
@@ -17,22 +18,27 @@ This glossary lists every technical term used on this site, in alphabetical orde
 
 - **Boolean** – a data type that can only be `True` or `False`, called `bool` in Python. ([Motor as a Sensor](../motors/motor-sensor.md))
 - **brightness** – how strongly a light shines, from `0` (off) to `100` (fully on). ([Light Matrix](../hub/light-matrix.md))
+- **bug** – a mistake in a program that causes unexpected results. ([Testing and Debugging](../planning/testing-debugging.md))
 
 ## C
 
 - **calibration** – testing and adjusting a sensor or device so its readings or movements are accurate. ([Calibration](../drivebase/calibration.md))
+- **call** – to run a function by using its name, after which the program comes back to where it was. ([Functions](../start/functions.md))
 - **character** – a single letter, digit or symbol. ([Light Matrix](../hub/light-matrix.md))
 - **coasting** – cutting the power to a motor and letting it spin freely until friction stops it. ([Motor](../motors/motor.md))
 - **colour sensor** – a sensor that detects the colour of a surface, how much light it reflects and how bright the room is. ([Colour Sensor](../sensors/colour.md))
 - **comment** – a line starting with `#` that Python ignores, written to help humans understand the code. ([Program Structure](../start/program-structure.md))
 - **constant** – a variable whose value never changes while the program runs, written in capital letters in Python. ([Status Light](../hub/status-light.md))
 - **coordinate** – a pair of numbers, such as `(x, y)`, that gives a position on a screen or display. ([Light Matrix](../hub/light-matrix.md))
+- **current** – how much electricity is flowing, measured in milliamps (mA) on the hub. ([Battery](../hub/battery.md))
 
 ## D
 
 - **DC motor** – a simple motor without an encoder that can only be turned on and off and have its power set. ([Motor](../motors/motor.md))
+- **debugging** – the process of finding and fixing bugs in a program. ([Testing and Debugging](../planning/testing-debugging.md))
 - **decision block** – a diamond in a flowchart that asks a question and splits the path based on the answer. ([Flowcharts](../planning/flowcharts.md))
 - **default value** – the value a parameter uses when we don't give one, such as a 500 Hz beep for 100 ms. ([Speaker](../hub/speaker.md))
+- **define** – to create a function with `def`, giving it a name and a code block that Python remembers but doesn't run yet. ([Functions](../start/functions.md))
 - **digital system** – a system that takes input from the real world, processes it and produces output, such as our robot. ([Developing Robot Code](../planning/developing-code.md))
 - **distance sensor** – a sensor that measures how far away an object is. ([Distance Sensor](../sensors/distance.md))
 - **documentation** – the official guide written by the people who made a code library, explaining every method and its parameters. ([Status Light](../hub/status-light.md))
@@ -43,6 +49,7 @@ This glossary lists every technical term used on this site, in alphabetical orde
 ## E
 
 - **echo** – a sound wave that bounces back off an object. ([Distance Sensor](../sensors/distance.md))
+- **elapsed time** – the time that has passed since we started measuring. ([StopWatch](../hub/stopwatch.md))
 - **encoder** – a sensor built into a motor that counts how many degrees the motor has turned. ([Motor](../motors/motor.md))
 - **event** – something that happens while a program runs, such as a button press or two objects colliding, that the program responds to. ([Program Structure](../start/program-structure.md))
 - **event-driven programming** – a style of programming where the program keeps checking for things to happen and then responds to them. ([Program Structure](../start/program-structure.md))
@@ -50,11 +57,13 @@ This glossary lists every technical term used on this site, in alphabetical orde
 ## F
 
 - **firmware** – special software built into a device that makes it work correctly every time we turn it on. ([Setup](../start/setup.md))
+- **flag variable** – a variable that stores `True` or `False` to control part of a program, such as `running` remembering whether the motor is turning. ([Fish Feeder](../planning/fish-feeder.md))
 - **flow arrow** – an arrow in a flowchart that shows the path the program takes, in one direction only. ([Flowcharts](../planning/flowcharts.md))
 - **flowchart** – a diagram that uses shapes and arrows to show each step in a program and how it moves from one step to the next. ([Developing Robot Code](../planning/developing-code.md))
 - **for loop** – a loop that repeats its code once for each item in a list or sequence. ([Gyro Driving](../drivebase/gyro-driving.md))
 - **force sensor** – a sensor like a button that can tell whether it is touched or pressed and measure how hard it is pressed. ([Force Sensor](../sensors/force.md))
 - **frequency** – how many times a sound wave vibrates each second, which sets how high or low a tone sounds. ([Speaker](../hub/speaker.md))
+- **function** – a named block of code that we can run again and again whenever we need it. ([Functions](../start/functions.md))
 - **function indicator** – a red dashed box drawn around the steps of a function in a flowchart. ([Flowcharts](../planning/flowcharts.md))
 
 ## G
@@ -85,6 +94,7 @@ This glossary lists every technical term used on this site, in alphabetical orde
 - **light matrix** – the 5×5 grid of lights on the front of the hub that can show pixels, icons, numbers and letters. ([Light Matrix](../hub/light-matrix.md))
 - **list** – a collection of items stored in a set order inside `[` and `]`, with commas between them. ([Light Matrix](../hub/light-matrix.md))
 - **load** – how hard something is pushing against a motor while it runs, measured in millinewton metres. ([Motor as a Sensor](../motors/motor-sensor.md))
+- **local variable** – a variable that only exists inside the function that created it. ([Functions](../start/functions.md))
 - **loop indicator** – a grey dashed box drawn around the steps in a flowchart that repeat in a loop. ([Flowcharts](../planning/flowcharts.md))
 
 ## M
@@ -95,6 +105,7 @@ This glossary lists every technical term used on this site, in alphabetical orde
 
 ## N
 
+- **nested if statement** – an `if` statement placed inside another `if` statement, which creates more paths that each need testing. ([Fish Feeder](../planning/fish-feeder.md))
 - **newton** – the unit (N) used to measure force, where 1 N is roughly the force of holding a 100 g block of chocolate. ([Force Sensor](../sensors/force.md))
 
 ## O
@@ -106,7 +117,7 @@ This glossary lists every technical term used on this site, in alphabetical orde
 
 ## P
 
-- **parameter** – a variable name in a function definition that receives a value sent into the function. ([Status Light](../hub/status-light.md))
+- **parameter** – a variable name in a function definition that receives a value sent into the function. ([Functions](../start/functions.md))
 - **pitch** – turning around the y-axis, like a plane pointing its nose up or down. ([IMU](../hub/imu.md))
 - **pixel** – one of the tiny dots of light that make up a screen or display. ([Light Matrix](../hub/light-matrix.md))
 - **placeholder** – code that does nothing, such as `pass`, used to fill a gap until we write the real code. ([Developing Robot Code](../planning/developing-code.md))
@@ -124,7 +135,8 @@ This glossary lists every technical term used on this site, in alphabetical orde
 - **random number** – a number picked by chance, such as a whole number from −180 to 180. ([Developing Robot Code](../planning/developing-code.md))
 - **reflected light** – the amount of the sensor's own light that bounces back from a surface, from 0% (black) to 100% (white). ([Colour Sensor](../sensors/colour.md))
 - **requirement** – something specific that a system needs to do, such as stopping when an object is within 100 mm. ([Developing Robot Code](../planning/developing-code.md))
-- **return value** – the value a function or method sends back to the code that called it. ([Speaker](../hub/speaker.md))
+- **return** – to send a value back from a function to the code that called it, which also ends the function. ([Functions](../start/functions.md))
+- **return value** – the value a function or method sends back to the code that called it. ([Functions](../start/functions.md))
 - **roll** – turning around the x-axis, like a plane dipping one wing. ([IMU](../hub/imu.md))
 - **running in the background** – running code on a schedule while the main loop keeps doing something else. ([Status Light](../hub/status-light.md))
 
@@ -143,7 +155,9 @@ This glossary lists every technical term used on this site, in alphabetical orde
 - **tempo** – the speed of a tune, measured in beats per minute. ([Speaker](../hub/speaker.md))
 - **terminal** – the panel in the editor where anything our program prints, and any error messages, are shown. ([Setup](../start/setup.md))
 - **terminal block** – a rounded rectangle in a flowchart that shows where a program or function starts and ends. ([Flowcharts](../planning/flowcharts.md))
+- **test case** – an input to try, together with the output we expect to see. ([Testing and Debugging](../planning/testing-debugging.md))
 - **threshold** – a set value that a reading must reach before the program counts it, such as the force needed for a press. ([Force Sensor](../sensors/force.md))
+- **trace table** – a table that records the value of each variable and the output as we follow a program one step at a time. ([Testing and Debugging](../planning/testing-debugging.md))
 - **tracing** – following a flowchart step by step with test values to check every path works. ([Flowcharts](../planning/flowcharts.md))
 - **tuple** – a group of values written in round brackets that works like a list but can't be changed. ([IMU](../hub/imu.md))
 - **turn rate** – how fast the robot turns, in degrees per second. ([Driving](../drivebase/driving.md))
@@ -155,6 +169,7 @@ This glossary lists every technical term used on this site, in alphabetical orde
 ## V
 
 - **variable** – a named place, like a labelled box, that stores a value our program can use and change. ([Light Matrix](../hub/light-matrix.md))
+- **voltage** – how strongly a battery pushes electricity around a circuit, measured in millivolts (mV) on the hub. ([Battery](../hub/battery.md))
 - **volume** – how loud a sound is, from `0` (silent) to `100` (loudest). ([Speaker](../hub/speaker.md))
 
 ## W

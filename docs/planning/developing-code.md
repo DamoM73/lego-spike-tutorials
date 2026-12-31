@@ -95,6 +95,8 @@ start main loop
 
 Our pseudocode uses some programming words and indentation, but it doesn't have to. Any clear set of steps works.
 
+For a plan that uses functions, see [Fish Feeder](fish-feeder.md).
+
 ## Build it
 
 We build the program in small steps and test each one before moving on. That way, if something goes wrong, we know it's in the part we just added.

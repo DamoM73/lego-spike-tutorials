@@ -6,11 +6,11 @@ Short, practical examples for programming the LEGO SPIKE Prime robot in Python u
 
 1. Start with **Getting Started** to set up Pybricks, connect the robot and learn how every program is structured.
 2. Then go to the page for the part of the robot we want to use:
-    - **Hub** → the status light, light matrix, speaker, buttons and motion sensor built into the hub
+    - **Hub** → the status light, light matrix, speaker, buttons, motion sensor and battery built into the hub, and the stopwatch for timing
     - **Motors** → controlling one motor at a time, and using a motor as a sensor
     - **Drive Base** → controlling both wheels together to drive and turn the robot
     - **Sensors** → the force, colour and distance sensors
-3. **Planning** shows how to plan a robot project with IPO tables, flowcharts and pseudocode.
+3. **Planning** shows how to plan a robot project with IPO tables, flowcharts and pseudocode. It also covers functions, testing and debugging.
 4. **Reference** has the full example programs, the solutions to every exercise and the licence.
 
 ## How each page works

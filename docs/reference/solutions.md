@@ -20,6 +20,24 @@ The hub beeps every time the loop repeats, instead of once at the start. Code in
 --8<-- "solutions/start/program_structure/ex3_traffic_light.py"
 ```
 
+## Functions
+
+### Exercise 1
+
+```python linenums="1"
+--8<-- "solutions/start/functions/ex1_traffic_light.py"
+```
+
+### Exercise 2
+
+```python linenums="1"
+--8<-- "solutions/start/functions/ex2_right_button.py"
+```
+
+### Exercise 3
+
+The hub still beeps every second, but the light never flashes. Defining a function only tells Python what its steps are. The steps don't run until we call it.
+
 ## Status Light
 
 ### Exercise 1
@@ -121,6 +139,34 @@ The answer is different for everyone. Most people can hear from about 20 Hz up t
 ```python linenums="1"
 --8<-- "solutions/hub/imu/ex3_turn_counter.py"
 ```
+
+## StopWatch
+
+### Exercise 1
+
+```python linenums="1"
+--8<-- "solutions/hub/stopwatch/ex1_timer.py"
+```
+
+### Exercise 2
+
+```python linenums="1"
+--8<-- "solutions/hub/stopwatch/ex2_ten_seconds.py"
+```
+
+### Exercise 3
+
+The time stays at or near 0. Each time the loop repeats, the program makes a new stopwatch that starts from 0. Devices and stopwatches belong in the setup, so they are created only once.
+
+## Battery
+
+### Exercise 1
+
+```python linenums="1"
+--8<-- "solutions/hub/battery/ex1_two_speeds.py"
+```
+
+Compare several readings for each speed. The numbers depend on the hub, the motor and how charged the battery is.
 
 ## Motor
 

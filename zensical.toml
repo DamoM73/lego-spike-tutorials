@@ -14,6 +14,7 @@ nav = [
   { "Getting Started" = [
     { "Setup" = "start/setup.md" },
     { "Program Structure" = "start/program-structure.md" },
+    { "Functions" = "start/functions.md" },
   ] },
   { "Hub" = [
     { "Status Light" = "hub/status-light.md" },
@@ -21,6 +22,8 @@ nav = [
     { "Speaker" = "hub/speaker.md" },
     { "Buttons" = "hub/buttons.md" },
     { "IMU" = "hub/imu.md" },
+    { "StopWatch" = "hub/stopwatch.md" },
+    { "Battery" = "hub/battery.md" },
   ] },
   { "Motors" = [
     { "Motor" = "motors/motor.md" },
@@ -40,6 +43,8 @@ nav = [
   { "Planning" = [
     { "Developing Robot Code" = "planning/developing-code.md" },
     { "Flowcharts" = "planning/flowcharts.md" },
+    { "Fish Feeder" = "planning/fish-feeder.md" },
+    { "Testing and Debugging" = "planning/testing-debugging.md" },
   ] },
   { "Reference" = [
     { "Examples" = "reference/examples.md" },

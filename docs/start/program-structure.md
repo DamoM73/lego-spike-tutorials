@@ -9,7 +9,7 @@
     - **event-driven programming** – a style of programming where the program keeps checking for things to happen and then responds to them.
     - **event** – something that happens while a program runs, such as a button press or two objects colliding, that the program responds to.
 
-Every robot program on this site has the same structure: a **setup** section that runs once, followed by a **main loop** that runs over and over. Once we know this structure, we can read any example and know where to add our own code.
+Every robot program on this site has the same structure: a **setup** section that runs once, followed by a **main loop** that runs over and over. Some programs also have a **functions** section above the setup, which we will learn about in [Functions](functions.md). Once we know this structure, we can read any example and know where to add our own code.
 
 ## Event-driven programming
 

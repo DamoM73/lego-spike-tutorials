@@ -22,7 +22,7 @@ Work on the `zensical` branch. Do the tasks in order, and check with Damien befo
     - images: `docs/assets/`; stylesheet: `docs/stylesheets/extra.css`
     - student zip: `docs/downloads/lego_spike_tutorials.zip` (git-ignored, built by `scripts/make_zip.py`)
 - **Scripts:**
-    - `python scripts/make_zip.py` builds the zip. Pybricks keeps programs in one flat list, so each file is named `<page>_<example>.py` inside a page folder. Expected: `Wrote docs/downloads/lego_spike_tutorials.zip (129 programs)` and no `WARNING` lines.
+    - `python scripts/make_zip.py` builds the zip. Pybricks keeps programs in one flat list, so each file is named `<page>_<example>.py` inside a page folder. Expected: `Wrote docs/downloads/lego_spike_tutorials.zip (149 programs)` and no `WARNING` lines.
     - `python scripts/check_explanations.py` checks every Code explanation against its example. Expected: `0 issue(s) found`.
     - `python scripts/update_starters.py` copies each exercise's wording from its page into the comment block at the top of its starter file. Run it after changing any exercise wording.
 - **Colour scheme** (from the LEGO Education SPIKE Prime Element Overview, set in `docs/stylesheets/extra.css`):
@@ -32,7 +32,7 @@ Work on the `zensical` branch. Do the tasks in order, and check with Damien befo
     - LEGO green `#00852b` (dark mode `#4cb86b`): Code explanation (note) callouts
     - red tint `#ee4b52`: warning callouts
     - Magenta is never used for callouts.
-- **Example rules:** every file starts with the full Pybricks template imports (add `, Icon` to line 3 when needed). Each example uses its method once, with only the supporting code needed to see it work, and keeps the `# Setup` / `# Main loop` structure. Comments are structural only (`# Setup`, `# Main loop`, `# Input`, `# Process`, `# Output`). If an example changes, update its code explanation and run the checker.
+- **Example rules:** every file starts with the full Pybricks template imports (add `, Icon` to line 3 when needed). Each example uses its method once, with only the supporting code needed to see it work, and keeps the `# Setup` / `# Main loop` structure. Programs with functions use the order imports, `# Functions`, `# Setup`, `# Main loop`. Comments are structural only (`# Setup`, `# Main loop`, `# Input`, `# Process`, `# Output`). If an example changes, update its code explanation and run the checker.
 - **Page templates:**
     - device pages (hub, motors, drive base, sensors): one-sentence description → "Possible uses:" list → Connect it → Set it up → Methods table → for each method: explanation, example, PRIMM callout, collapsible `??? note "Code explanation"` → Documentation (standard sentence) → Exercises
     - lesson pages (Program Structure, Gyro Driving): concept sections, each with an example, PRIMM and a code explanation, then Exercises
@@ -145,7 +145,7 @@ Also add a `LICENSE` file with the GPLv3 text if Damien agrees. **Confirm first.
 
 ## 6. Final checks
 
-1. Run `python scripts/make_zip.py`. Expected: 129 programs, no warnings.
+1. Run `python scripts/make_zip.py`. Expected: 149 programs, no warnings.
 2. Run `python scripts/update_starters.py`. Expected: `0 starter file(s) updated`.
 3. Run `python scripts/check_explanations.py`. Expected: `0 issue(s) found`.
 4. Run `zensical build --clean`. Expected: `No issues found`.
