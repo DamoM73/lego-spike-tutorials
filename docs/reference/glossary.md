@@ -57,7 +57,7 @@ This glossary lists every technical term used on this site, in alphabetical orde
 ## F
 
 - **firmware** – special software built into a device that makes it work correctly every time we turn it on. ([Setup](../start/setup.md))
-- **flag variable** – a variable that stores `True` or `False` to control part of a program, such as `running` remembering whether the motor is turning. ([Fish Feeder](../planning/fish-feeder.md))
+- **flag variable** – a variable that stores `True` or `False` to control part of a program, such as `mixing` remembering whether the motor is turning. ([Drink Mixer](../planning/drink-mixer.md))
 - **flow arrow** – an arrow in a flowchart that shows the path the program takes, in one direction only. ([Flowcharts](../planning/flowcharts.md))
 - **flowchart** – a diagram that uses shapes and arrows to show each step in a program and how it moves from one step to the next. ([Developing Robot Code](../planning/developing-code.md))
 - **for loop** – a loop that repeats its code once for each item in a list or sequence. ([Gyro Driving](../drivebase/gyro-driving.md))
@@ -105,7 +105,7 @@ This glossary lists every technical term used on this site, in alphabetical orde
 
 ## N
 
-- **nested if statement** – an `if` statement placed inside another `if` statement, which creates more paths that each need testing. ([Fish Feeder](../planning/fish-feeder.md))
+- **nested if statement** – an `if` statement placed inside another `if` statement, which creates more paths that each need testing. ([Drink Mixer](../planning/drink-mixer.md))
 - **newton** – the unit (N) used to measure force, where 1 N is roughly the force of holding a 100 g block of chocolate. ([Force Sensor](../sensors/force.md))
 
 ## O

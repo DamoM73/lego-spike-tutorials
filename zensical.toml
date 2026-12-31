@@ -43,7 +43,7 @@ nav = [
   { "Planning" = [
     { "Developing Robot Code" = "planning/developing-code.md" },
     { "Flowcharts" = "planning/flowcharts.md" },
-    { "Fish Feeder" = "planning/fish-feeder.md" },
+    { "Drink Mixer" = "planning/drink-mixer.md" },
     { "Testing and Debugging" = "planning/testing-debugging.md" },
   ] },
   { "Reference" = [

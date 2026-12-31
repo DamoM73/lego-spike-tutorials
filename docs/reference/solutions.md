@@ -25,7 +25,7 @@ The hub beeps every time the loop repeats, instead of once at the start. Code in
 ### Exercise 1
 
 ```python linenums="1"
---8<-- "solutions/start/functions/ex1_traffic_light.py"
+--8<-- "solutions/start/functions/ex1_ready_set_go.py"
 ```
 
 ### Exercise 2
