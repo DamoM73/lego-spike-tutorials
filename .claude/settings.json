@@ -32,7 +32,8 @@
       "Bash(grep -rnE '^\\(!!!|\\\\?\\\\?\\\\?\\).*`' docs)",
       "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" https://docs.pybricks.com/en/stable/tools/index.html)",
       "Bash(.venv/Scripts/python \"C:/Users/DamoM/AppData/Local/Temp/claude/s/278283927160/scratchpad/extract.py\" main)",
-      "Bash(PYTHONUTF8=1 .venv/Scripts/zensical serve)"
+      "Bash(PYTHONUTF8=1 .venv/Scripts/zensical serve)",
+      "PowerShell(Start-Sleep 1; Get-NetTCPConnection -LocalPort 8000 -State Listen -ErrorAction SilentlyContinue | ForEach-Object { Get-Process -Id $_.OwningProcess | Select-Object Id, ProcessName, Path, StartTime }; Get-Process zensical -ErrorAction SilentlyContinue | Select-Object Id, Path, StartTime; exit 0)"
     ]
   }
 }
