@@ -25,7 +25,14 @@
       "Bash(curl -sL -w '%{http_code} %{content_type} %{size_download} bytes\\\\n' -o /c/Users/DamoM/AppData/Local/Temp/claude/d--GIT-lego-spike-tutorials/6ab44a8d-85af-45e0-9e15-7199d131b524/scratchpad/live.zip https://damom73.github.io/lego-spike-tutorials/downloads/lego_spike_tutorials.zip)",
       "Bash(D:/GIT/lego-spike-tutorials/.venv/Scripts/python -c 'import zipfile,sys; z=zipfile.ZipFile\\(sys.argv[1]\\); n=[i for i in z.namelist\\(\\) if i.endswith\\('\\\\''.py'\\\\''\\)]; print\\(len\\(n\\),'\\\\''programs, test:'\\\\'', z.testzip\\(\\) or '\\\\''OK'\\\\''\\)' /c/Users/DamoM/AppData/Local/Temp/claude/d--GIT-lego-spike-tutorials/6ab44a8d-85af-45e0-9e15-7199d131b524/scratchpad/live.zip)",
       "Bash(curl -s -o /dev/null -w \"%{http_code} old Sphinx URL /01_setup.html\\\\n\" https://damom73.github.io/lego-spike-tutorials/01_setup.html)",
-      "Bash(curl -s -o /dev/null -w \"%{http_code} live site\\\\n\" https://damom73.github.io/lego-spike-tutorials/)"
+      "Bash(curl -s -o /dev/null -w \"%{http_code} live site\\\\n\" https://damom73.github.io/lego-spike-tutorials/)",
+      "Bash(cat docs/planning/developing-code.md docs/planning/flowcharts.md docs/hub/imu.md; git status -sb; ls -a . .venv .venv/Scripts ~/.claude/skills .claude)",
+      "Read(//c/Users/DamoM/.claude/skills/**)",
+      "Bash(git switch *)",
+      "Bash(grep -rnE '^\\(!!!|\\\\?\\\\?\\\\?\\).*`' docs)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" https://docs.pybricks.com/en/stable/tools/index.html)",
+      "Bash(.venv/Scripts/python \"C:/Users/DamoM/AppData/Local/Temp/claude/s/278283927160/scratchpad/extract.py\" main)",
+      "Bash(PYTHONUTF8=1 .venv/Scripts/zensical serve)"
     ]
   }
 }
