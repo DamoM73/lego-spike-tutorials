@@ -104,7 +104,7 @@ This fits with [input, process, output](program-structure.md#input-process-outpu
     - **line 26** → turns the status light on in the colour stored in `colour`.
 
 !!! tip "Name functions after what they do"
-    Start a function's name with a verb, such as `start_feed` or `flash_green`. Then we can tell what the function does each time we see it called, without looking back at its steps.
+    Start a function's name with a verb, such as `start_mixer` or `flash_green`. Then we can tell what the function does each time we see it called, without looking back at its steps.
 
 !!! warning "Changing a variable inside a function"
     Setting a variable inside a function makes a new **local variable**. It only exists inside that function, so the main program's variable doesn't change, even if both have the same name. To change the main program's variable, return the new value from the function, or change the variable in the main loop.
@@ -118,9 +118,9 @@ Starter files are in the `functions` folder of your tutorial files. Solutions ar
 
 ### Exercise 1
 
-Starter: `functions/ex1_traffic_light`
+Starter: `functions/ex1_ready_set_go`
 
-Can you write a function called `show_light` that turns the status light on in a colour and then waits? It should have two parameters: the colour and the time in milliseconds. Use it to make the traffic light program shorter.
+The starter program counts down to the start of a race. Can you write a function called `show_count` that shows a number, plays a beep and then waits half a second? It should have two parameters: the number and the frequency of the beep. Use it to make the program shorter.
 
 ### Exercise 2
 

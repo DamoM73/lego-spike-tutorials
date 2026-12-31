@@ -5,15 +5,18 @@ from pybricks.robotics import DriveBase
 from pybricks.tools import wait, StopWatch
 
 # Functions
-def show_light(colour, time):
-    hub.light.on(colour)
-    wait(time)
+# start_mixer: set the stopwatch to 0, start the motor
+def start_mixer():
+    stopwatch.reset()
+    mixer_motor.run(500)
 
 # Setup
+# Set up the hub, the motor and the stopwatch
 hub = PrimeHub()
+mixer_motor = Motor(Port.E, Direction.CLOCKWISE)
+stopwatch = StopWatch()
+start_mixer()
 
 # Main loop
 while True:
-    show_light(Color.GREEN, 3000)
-    show_light(Color.YELLOW, 1000)
-    show_light(Color.RED, 3000)
+    pass

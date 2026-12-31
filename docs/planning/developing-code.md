@@ -95,7 +95,7 @@ start main loop
 
 Our pseudocode uses some programming words and indentation, but it doesn't have to. Any clear set of steps works.
 
-For a plan that uses functions, see [Fish Feeder](fish-feeder.md).
+For a plan that uses functions, see [Drink Mixer](drink-mixer.md).
 
 ## Build it
 

@@ -5,31 +5,32 @@ from pybricks.robotics import DriveBase
 from pybricks.tools import wait, StopWatch
 
 # Functions
-def start_feed():
-    feeder_motor.reset_angle(0)
-    feeder_motor.run(200)
+def start_mixer():
+    stopwatch.reset()
+    mixer_motor.run(500)
 
-def stop_feed():
-    feeder_motor.stop()
+def stop_mixer():
+    mixer_motor.stop()
 
 # Setup
 hub = PrimeHub()
-feeder_motor = Motor(Port.E, Direction.CLOCKWISE)
-running = False
+mixer_motor = Motor(Port.E, Direction.CLOCKWISE)
+stopwatch = StopWatch()
+mixing = False
 
 # Main loop
 while True:
     # Input
     pressed = hub.buttons.pressed()
-    print(running, feeder_motor.angle())
+    print(mixing, stopwatch.time())
 
     # Process and output
-    if not running:
+    if not mixing:
         if Button.LEFT in pressed:
-            start_feed()
+            start_mixer()
     else:
-        if feeder_motor.angle() >= 270:
-            stop_feed()
-            running = False
+        if stopwatch.time() >= 5000:
+            stop_mixer()
+            mixing = False
 
     wait(200)
